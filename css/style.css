@@ -1,0 +1,110 @@
+
+
+:root{
+    --accent:#6a4c93;
+    --accent-dark:#4b2e6f;
+    --muted:#555;
+  }
+  *{box-sizing:border-box}
+  body{font-family:'Cairo',sans-serif;margin:0;background:#faf9f7;color:#222}
+  /* الهيد  افقي*/
+  .container-row{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px}
+  .site-header{background:#746767;color:#fff;position:sticky;top:0;z-index:100}
+  .logo{font-weight:700;font-size:18px}
+  .nav ul{list-style:none;display:flex;gap:14px;margin:0;padding:0}
+  .nav a{color:#fff;text-decoration:none;padding:8px 10px;border-
+  
+  radius:6px}
+
+  /* hamhurger*/
+  .menu-toggle{display:none;color:#fff;font-size:22px;cursor:pointer}
+  
+  /* Hero */
+  .hero{display:flex;gap:30px;align-items:center;justify-content:space-between;padding:40px;max-width:1100px;margin:30px auto}
+  .hero-left{max-width:55%}
+  .hero-left h1{font-size:34px;margin:0 0 12px}
+  .lead{color:var(--muted)}
+  .hero-actions{margin-top:18px}
+  .btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-outline{background:transparent;border:1px solid var(--accent);color:var(--accent)}
+  
+  .hero-right{max-width:40%}
+  
+  /* Slider  */
+  .slider{width:100%;overflow:hidden;border-radius:10px}
+  .slides{display:flex;transition:transform 0.6s ease}
+  .slides img{width:100%;height:400px;object-fit:cover}
+  
+  /* Quotes */
+  .quotes{padding:30px 20px}
+  .quotes-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .quote{background:#fff4ea;padding:16px;border-radius:10px;min-width:200px}
+  
+  /* Categories */
+  .categories{padding:30px 20px}
+  .cat-grid{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+  
+  .cat-card{background:#fff;border-radius:10px;padding:18px 24px;text-decoration:none;color:#222;display:flex;flex-direction:column;align-items:center;gap:8px;min-width:140px}
+  
+  /* Cards / container */
+  .container{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:20px}
+  .card{background:#fff;border-radius:10px;padding:16px;width:260px;box-shadow:0 6px 18px rgba(0,0,0,0.06);text-align:right}
+  .thumb{width:100%;height:160px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+  .back-link{display:inline-block;margin:20px}
+  
+  /* Page color schemes */
+  .romance{background:#f9e2ea;color:#b3005
+  
+  9}
+  .mystery{background:#f0f1e2;color:#1e1717}
+  .fantasy{background:#f9faea;color:#4b0082}
+  .adventure{background:#e6f7ff;color:#004d66}
+  
+  /* Form container */
+  .form-container{max-width:420px;margin:30px auto;padding:18px;background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+  .form-container input{width:100%;padding:10px;margin:8px 0;border-radius:6px;border:1px solid #ddd}
+  .form-container button{background:var(--accent);color:#fff;padding:10px;border-radius:8px;border:none}
+  .small{font-size:14px;color:var(--muted)}
+  
+  
+  /* Footer */
+  .site-footer{background:#f3efe8;padding:12px;margin-top:30px}
+  
+  /* Responsive */
+  @media (max-width:900px){
+    .hero{flex-direction:column}
+    .hero-left,.hero-right{max-width:100%}
+    .slides img{height:260px}
+  }
+  @media (max-width:720px){
+    .nav ul{display:none;flex-direction:column;background:#7e6e6e;padding:10px;position:absolute;right:12px;top:56px;border-radius:8px}
+    .nav ul.show{display:flex}
+    .menu-toggle{display:block}
+    .container-row{padding:8px}
+  }
+
+  
+/* Toast Notification 
+.toast {
+    visibility: hidden;
+    min-width: 250px;
+    background: #333;
+    color: #e26a6a;
+    text-align: center;
+    border-radius: 5px;
+    padding: 12px;
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    opacity: 0;
+    transition: opacity 0.3s, visibility 0.3s;
+  }
+  .toast.show {
+    visibility: visible;
+    opacity: 1;
+  }*/
+  
+  
